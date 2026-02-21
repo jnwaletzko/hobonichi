@@ -2,7 +2,10 @@
   "name": "Next.js Dev Box",
   "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
   "features": {
-    "ghcr.io/devcontainers/features/github-cli:1": {}
+    "ghcr.io/devcontainers/features/github-cli:1": {},
+    "ghcr.io/devcontainers/features/sshd:1": {
+        "version": "latest"
+    }
   },
   "postCreateCommand": "npm install",
   "forwardPorts": [3000],
@@ -11,5 +14,5 @@
       "label": "Next.js",
       "onAutoForward": "openBrowser"
     }
-  }
+  },
 }
