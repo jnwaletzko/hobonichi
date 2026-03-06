@@ -2,4 +2,29 @@
 @import "tailwindcss/components";
 @import "tailwindcss/utilities";
 
-/* This file is for your main application CSS */
+@layer base {
+  body {
+    @apply selection:bg-stone-200;
+  }
+}
+
+@layer components {
+  .phx-no-feedback.invalid-feedback,
+  .phx-no-feedback .invalid-feedback {
+    display: none;
+  }
+}
+
+/* LiveView specific */
+.phx-click-loading {
+  opacity: 0.5;
+  transition: opacity 200ms;
+}
+
+.phx-loading {
+  cursor: wait;
+}
+
+.phx-modal-open {
+  overflow: hidden;
+}

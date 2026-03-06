@@ -1,0 +1,9 @@
+.git
+.elixir_ls
+_build
+deps
+node_modules
+tmp
+cover
+doc
+.env
