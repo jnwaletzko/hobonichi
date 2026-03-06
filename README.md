@@ -42,6 +42,10 @@ fly launch     # First-time setup
 fly deploy     # Subsequent deploys
 ```
 
+## Branch Deployments
+
+This project supports branch deployments via Fly.io. Each pull request can be deployed to a preview environment for testing before merging.
+
 ## Tech Stack
 
 - **Elixir** 1.19 / **Erlang** OTP 27
